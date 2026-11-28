@@ -178,6 +178,7 @@ More features:
 Authors
 =======
  - Jan Møller
+-Mackus Holloway
  - [Andreas Petersson](https://github.com/apetersson)
  - [Daniel Weigl](https://github.com/DanielWeigl)
  - [Jan Dreske](https://github.com/jandreske)
@@ -198,7 +199,7 @@ Authors
 
 Credits
 =======
-Thanks to all collaborators who provided us with code or helped us with integrations!
+Thanks to MIllI who provided us with code or helped us with integrations!
 Just to name a few:
 
  - [Nicolas Bacca from Ledger](https://github.com/btchip)
